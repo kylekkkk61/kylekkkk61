@@ -1,25 +1,34 @@
-### Hi there 👋
+### Hi, I'm Kyle 👋
 
-<div align="center">
-  <img height="195" src="https://kyle-readme-stats.vercel.app/api?username=kylekkkk61&show_icons=true&bg_color=161616&title_color=f0eadd&text_color=f0eadd&icon_color=8da3b5&hide_border=true&rank_icon=github" alt="GitHub Stats">
-  <img height="195" src="https://kyle-readme-stats.vercel.app/api/top-langs/?username=kylekkkk61&layout=compact&card_width=350&bg_color=161616&title_color=f0eadd&text_color=f0eadd&hide_border=true" alt="Top Languages">
-</div>
+I'm Ping-Ju (Kyle) Wu, a FinTech builder studying for an **MSc in Financial Technology at Warwick Business School** (2026–27), based in the UK.
 
-FinTech builder turning market problems, product ideas, and trading workflows into structured tools and execution-aware systems.
+I work where markets, products and code meet: I research how trading actually works in practice, turn what I find into working tools, and build with AI coding agents to ship tested, documented tools.
 
-<!--START_SECTION:vibe-->
-```text
-⌘ AI-Native Build Workflow
+**What I focus on**
 
-I build through an AI-native workflow: combining coding agents, structured prompts, review loops, and lightweight agent harnesses to turn product ideas into tested, documented, working systems.
+- **Trading systems and market microstructure:** execution quality, order workflows, risk controls
+- **FinTech product:** from user research to a working prototype
+- **AI-assisted building:** orchestrating multiple models (mainly Claude and Codex) across research, coding and review
+- **White-hat security research:** AI-assisted vulnerability research and responsible disclosure
 
-Time Reclaimed: 6665 hrs 45 mins
-Decisions Made: 26663
+### Selected work
 
-AI Workflow Metrics:
-AI Workflow Throughput    46.61B tokens
-Last 14 Days             ▃▂▁▁▁▁▁▂▂▁▁▆██
-Human Prompts              8,089
-Output Leverage          1× Direction ──[ AI WORKFLOW ]──▶ 37.1× Execution
-```
-<!--END_SECTION:vibe-->
+| Project | What it is | Links |
+|---|---|---|
+| **Kaiyn Trading Bot** | Telegram-based signal and execution workflow for a private trading community: structured signals, chart updates, confirmation-first execution, audit trails | [repo](https://github.com/kaiyn-capital/kaiyn-trading-bot) · [site](https://kaiyn.kylewu.me) |
+| **Prediction Market Execution Lab** | Research lab testing whether short-horizon Polymarket BTC pricing edges survive spread, latency, failed fills and settlement | [repo](https://github.com/kylekkkk61/prediction-market-execution-lab) · [write-up](https://pm-lab.kylewu.me/) · [dashboard](https://prediction-market-execution-lab-4byaayq2atzengbe26nkfb.streamlit.app/) |
+| **TicketLock** | Group project for the MSc *Blockchain and Distributed Ledger Technologies* module: NFT tickets you own, transfer and use once, with email sign-in, no wallet app and no user fees. Demo on Base Sepolia | [repo](https://github.com/kylekkkk61/ticketlock) · [demo](https://ticketlock.kylewu.me) |
+| **kylewu.me** | My portfolio site: Next.js, TypeScript, Tailwind CSS | [repo](https://github.com/kylekkkk61/kylewu.me) · [site](https://kylewu.me) |
+
+### Security research
+
+I do white-hat security research supported by my own AI workflows, and report findings through coordinated disclosure.
+
+<!-- Uncomment once the advisories are published and the CVE IDs are assigned:
+- CVE-XXXX-XXXXX: short description (link to the GitHub Security Advisory)
+- CVE-XXXX-XXXXX: short description (link to the GitHub Security Advisory)
+-->
+
+### Elsewhere
+
+[Portfolio](https://kylewu.me) · [LinkedIn](https://www.linkedin.com/in/kylewu0610)
